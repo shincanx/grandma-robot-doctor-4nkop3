@@ -6,6 +6,6 @@
 
 A make.fun bounty entry: one sentence explaining a modern job to grandma.
 
-Bounty: https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9
+Bounty: [Explain Your Job to Grandma in One Line](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
 Run `python3 main.py`; it writes the line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR`.
